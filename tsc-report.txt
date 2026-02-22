@@ -1,0 +1,1 @@
+src/pages/AdminPanel.tsx(75,28): error TS2367: This comparison appears to be unintentional because the types '"aprovado" | "recusado"' and '"pendente"' have no overlap.

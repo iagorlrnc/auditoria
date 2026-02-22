@@ -1,0 +1,7 @@
+
+C:\Users\iagoor\Downloads\auditoria\project\src\contexts\AuthContext.tsx
+  24:1  warning  Unused eslint-disable directive (no problems were reported from 'react-refresh/only-export-components')
+
+Ô£û 1 problem (0 errors, 1 warning)
+  0 errors and 1 warning potentially fixable with the `--fix` option.
+
